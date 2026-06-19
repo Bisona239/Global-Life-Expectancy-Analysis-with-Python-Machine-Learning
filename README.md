@@ -15,7 +15,6 @@ and visualisation techniques to uncover patterns across countries and continents
 - Exploratory Data Analysis (EDA)
 - Data visualisation
 - Machine Learning  (Cluster analysis)
-- Power BI interactive dashboard presentation
 
 ## Analysis Workflow
 ### Step 1
@@ -45,12 +44,9 @@ Which continents have the highest average life expectancy?
 ### Step 6
 Machine learning (cluster analysis)
 
-### Step 7
-Dashboard presentation (Power BI)
-
 ## Results of analysis
 ### Objective 1 (Highest/Lowest countries) 
-Countries with the highest life expectancy were predominantly high-income nations with strong healthcare systems. In contrast, those with the lowest were concentrated in low-income regions with higher disease burdens and limited access to healthcare.
+Countries with the highest life expectancy were predominantly high-income nations with strong healthcare systems. In contrast, those with the lowest were concentrated in low-income regions with higher disease burdens and limited access to healthcare. Multivariate analysis and ANOVA statistical analysis
 
 ### Objective 2 (Trends over time) 
 Life expectancy shows a general upward trend over time, reflecting global improvements in healthcare access, vaccination, and disease control, although disparities persist across regions.
@@ -60,3 +56,5 @@ A strong positive relationship exists between GDP per capita and life expectancy
 
 ### Objective 4 (Regional differences) 
 Significant variation in life expectancy is observed across income groups and regions, highlighting persistent global health inequalities.
+
+## Conclusion
