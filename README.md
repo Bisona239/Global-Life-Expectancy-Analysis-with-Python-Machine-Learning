@@ -1,6 +1,6 @@
-# Global-Life-Expectancy-Analysis-with-Python-Machine-Learning
+# Global-Life-Expectancy-Analysis-with-Clustering
 This project explores global life expectancy trends using Python and publicly available data. It demonstrates data cleaning, exploratory data analysis, 
-and visualization techniques to uncover patterns across countries and continents, with a focus on the relationship between economic indicators and health outcomes.
+and visualisation techniques to uncover patterns across countries and continents, with a focus on the relationship between economic indicators and health outcomes.
 
 ## Objectives
 - Clean and prepare the life expectancy dataset.
@@ -8,10 +8,9 @@ and visualization techniques to uncover patterns across countries and continents
 - Examine trends in life expectancy over time.
 - Explore the relationship between GDP and life expectancy.
 - Compare life expectancy across regions or income groups.
-- Visualise key findings using charts.
 
 ## Skills demonstrated
-- Python (Pandas, NumPy, Matplotlib)
+- Python (Pandas, NumPy, Matplotlib, Plotly)
 - Data cleaning
 - Exploratory Data Analysis (EDA)
 - Data visualisation
@@ -49,4 +48,15 @@ Machine learning (cluster analysis)
 ### Step 7
 Dashboard presentation (Power BI)
 
-## Conclusion
+## Results of analysis
+### Objective 1 (Highest/Lowest countries) 
+Countries with the highest life expectancy were predominantly high-income nations with strong healthcare systems. In contrast, those with the lowest were concentrated in low-income regions with higher disease burdens and limited access to healthcare.
+
+### Objective 2 (Trends over time) 
+Life expectancy shows a general upward trend over time, reflecting global improvements in healthcare access, vaccination, and disease control, although disparities persist across regions.
+
+### Objective 3 (GDP relationship)
+A strong positive relationship exists between GDP per capita and life expectancy, although the relationship exhibits diminishing returns at higher income levels.
+
+### Objective 4 (Regional differences) 
+Significant variation in life expectancy is observed across income groups and regions, highlighting persistent global health inequalities.
