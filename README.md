@@ -56,15 +56,15 @@ Which have the lowest?
 
 
 How has life expectancy changed over time?
-<img width="1280" height="369" alt="image" src="https://github.com/user-attachments/assets/ee32cabf-494a-4ae1-888b-2dce14c23e86" />
-<img width="1280" height="477" alt="image" src="https://github.com/user-attachments/assets/0290c3bc-2250-4a92-9968-589c0cd10c32" />
+<img width="1280" height="257" alt="image" src="https://github.com/user-attachments/assets/2f83cb72-743e-4d53-b0e2-6e5d7f975579" />
+<img width="1280" height="489" alt="image" src="https://github.com/user-attachments/assets/9ed88be5-b5a6-42d6-b330-2d6436aa9200" />
 
 
-
-Looking at Gabon as a case study, Life Expectancy increases but later falls. Showing that although there is a general increase in 
+Looking at Gabon and India as case studies, Life Expectancy increases but later falls. Showing that although there is a general increase in 
 life expectancy, some countries differ slightly at different points.
 <img width="1280" height="171" alt="image" src="https://github.com/user-attachments/assets/33a30b2f-bd6c-44c9-963f-ce0c15527a68" />
-<img width="1280" height="495" alt="image" src="https://github.com/user-attachments/assets/76459a86-d344-4113-94bf-c51510733f19" />
+<img width="500" height="495" alt="image" src="https://github.com/user-attachments/assets/76459a86-d344-4113-94bf-c51510733f19" />
+<img width="500" height="495" alt="image" src="https://github.com/user-attachments/assets/b9ceefb8-0009-4023-9d02-6db46ce7d1e0" />
 
 
 
